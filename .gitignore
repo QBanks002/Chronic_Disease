@@ -1,0 +1,10 @@
+# Raw data — too large and re-downloadable
+data/
+*.csv
+
+# pgAdmin files
+*.pgpass
+
+# OS
+.DS_Store
+Thumbs.db
